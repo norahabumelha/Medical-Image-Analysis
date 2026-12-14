@@ -1,5 +1,8 @@
 # Medical-Image-Analysis
 ### Lung Tumor Detection & Segmentation and Skin Lesion Classification
+---
+**Course:** BSCS 4388 – Computer Vision  
+**Project:** Medical Image Analysis
 
 ## Overview
 
@@ -126,11 +129,3 @@ medical-image-analysis/
     ├── skin_confusion_matrix.png
     └── skin_prediction_examples.png
 ```
-
-## Important Note
-
-This project was developed for academic and educational purposes as part of a Computer Vision course. The models are experimental and are not intended for clinical diagnosis or medical decision-making.
-
----
-**Course:** BSCS 4388 – Computer Vision  
-**Project:** Medical Image Analysis
